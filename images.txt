@@ -4,4 +4,4 @@
 #xhofe/alist:latest
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
-cp0204/smartstrm:latest
+nevinee/qbittorrent:4.3.9-iyuu
