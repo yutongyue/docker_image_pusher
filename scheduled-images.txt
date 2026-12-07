@@ -7,3 +7,4 @@ openlistteam/openlist:latest
 rustdesk/rustdesk-server:latest
 mtphotos/mt-photos:latest
 snowdreamtech/frps:latest
+gangz1o/glash:latest
