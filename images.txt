@@ -4,4 +4,4 @@
 #xhofe/alist:latest
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
-mtphotos/mt-photos:latest
+dr34m/tao-sync:latest
