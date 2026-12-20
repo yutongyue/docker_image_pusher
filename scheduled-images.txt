@@ -9,3 +9,4 @@ mtphotos/mt-photos:latest
 snowdreamtech/frps:latest
 gangz1o/glash:latest
 dr34m/tao-sync:latest
+jxxghp/moviepilot-v3:latest
