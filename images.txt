@@ -5,4 +5,4 @@
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
 hbq0405/osm:latest
-postgres:16-alpine
+
